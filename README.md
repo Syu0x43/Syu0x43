@@ -22,13 +22,13 @@
 
 <div align="center">
  
-  <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=lisardowo&api_domain=hackatime.hackclub.com&custom_title=Hackatime+Stats&layout=compact&langs_count=4&theme=tokyonight&hide_border=true" alt="Wakatime Stats" />
+  <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=Syu0x43&api_domain=hackatime.hackclub.com&custom_title=Hackatime+Stats&layout=compact&langs_count=4&theme=tokyonight&hide_border=true" alt="Wakatime Stats" />
   <br>
   <img src="https://streak-stats.demolab.com?user=Syu0x43&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github.com/lisardowo/lisardowo/blob/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+  <img src="https://github.com/lisardowo/Syu0x43/blob/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </div>
 
 ---
@@ -56,7 +56,7 @@
   </a>
 </p>
 <p align = "center">
- <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=lisardowo&show_icons=true&theme=nightowl&count_private=true" alt="Top Languages" />
+ <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Syu0x43&show_icons=true&theme=nightowl&count_private=true" alt="Top Languages" />
 </p>
 
 
